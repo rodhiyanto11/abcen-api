@@ -1,0 +1,9 @@
+test/
+.idea/
+logs/
+*.log
+httpRequests/
+storage/
+templates/
+main
+github.com/rodhiyanto/recap-api
